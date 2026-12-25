@@ -8,10 +8,12 @@
     <!-- CSRF Token -->
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
+    <meta name="referrer" content="no-referrer">
     <title>{{ config('app.name', 'Laravel') }}</title>
 
     <!-- Styles -->
     <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/auth.css" rel="stylesheet">
 
     <!-- Scripts -->
     <script>
@@ -27,7 +29,7 @@
                 <div class="navbar-header">
 
                     <!-- Collapsed Hamburger -->
-                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#app-navbar-collapse">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#app-navbar-collapse" aria-expanded="false" aria-controls="app-navbar-collapse">
                         <span class="sr-only">Toggle Navigation</span>
                         <span class="icon-bar"></span>
                         <span class="icon-bar"></span>
@@ -78,14 +80,12 @@
             </div>
         </nav>
 
-        @yield('content')
-    </div>
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12 md-offset-1">
+        <main>
+            <div class="container">
                 @include('layouts.partials._notifications')
-            </div>  
-        </div>
+            </div>
+            @yield('content')
+        </main>
     </div>
     <!-- Scripts -->
     <script src="/js/app.js"></script>

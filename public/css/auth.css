@@ -1,0 +1,86 @@
+.auth-panel {
+    max-width: 620px;
+    margin: 24px auto;
+    border-radius: 8px;
+    color: #233446;
+}
+
+.auth-panel.panel-default > .panel-heading {
+    background: #fff;
+    border-radius: 8px 8px 0 0;
+    padding: 24px;
+}
+
+.auth-panel h1 {
+    margin: 0;
+    color: #233446;
+    font-size: 24px;
+    line-height: 1.25;
+}
+
+.auth-panel p {
+    margin: 8px 0 0;
+    color: #485c70;
+    line-height: 1.6;
+}
+
+.auth-panel .panel-body {
+    padding: 24px;
+}
+
+.auth-panel .form-control {
+    color: #233446;
+    font-size: 16px;
+    min-height: 44px;
+    border-color: #748496;
+}
+
+.auth-panel .btn {
+    min-height: 44px;
+    padding: 11px 14px;
+    white-space: normal;
+}
+
+.auth-panel .btn-primary {
+    background: #175a88;
+    border-color: #175a88;
+}
+
+.auth-panel .btn-primary:hover {
+    background: #103f60;
+}
+
+.auth-panel a.btn-link {
+    color: #175a88;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.auth-panel :focus-visible {
+    outline: 3px solid #175a88;
+    outline-offset: 3px;
+}
+
+.auth-panel .has-error .form-control {
+    border-color: #a94442;
+}
+
+.auth-panel .help-block {
+    overflow-wrap: anywhere;
+}
+
+.auth-panel .form-group:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 991px) {
+    .auth-panel .panel-body, .auth-panel.panel-default > .panel-heading {
+        padding: 18px;
+    }
+
+    .auth-panel .btn {
+        display: block;
+        width: 100%;
+        margin-top: 6px;
+    }
+}
